@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+.p2/
+.eclipse/
+*.log
+
+# Database
+*.db
+
+
+
+
+
+
+
+
+
+
+
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.eclipse/
+.p2/
+*.log
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
